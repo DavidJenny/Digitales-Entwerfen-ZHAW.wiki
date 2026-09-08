@@ -6,6 +6,7 @@ https://youtu.be/klzmHvC3ktk
 
 ![Video test](https://youtu.be/klzmHvC3ktk)
 
+https://youtu.be/klzmHvC3ktk
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/tutorials/assets/basic_geometry.png"> 
 
 ### Vectors

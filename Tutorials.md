@@ -10,5 +10,5 @@ https://github.com/user-attachments/assets/ec00db05-74f5-49e8-96a4-be11449909b6
 <iframe
   width="560"
   height="315"
-  src="https://youtu.be/klzmHvC3ktk?si=BAYwD8UH2XDL7J_N">
+  src="https://www.youtube.com/watch?v=klzmHvC3ktk">
 </iframe>

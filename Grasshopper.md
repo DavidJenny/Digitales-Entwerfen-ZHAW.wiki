@@ -1,5 +1,5 @@
 # Basic operations
-## Basic geometry
+## Primitives
 
 https://github.com/user-attachments/assets/ec00db05-74f5-49e8-96a4-be11449909b6
 

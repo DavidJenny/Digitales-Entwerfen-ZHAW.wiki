@@ -16,6 +16,10 @@ https://github.com/user-attachments/assets/b76f3e97-024a-4003-843f-c53b0332870f
 
 https://github.com/user-attachments/assets/6decad08-02a5-4bf5-a631-04da1fa61d64
 
+### planes + lines
+
+https://github.com/user-attachments/assets/ed984f5a-ae3f-42bd-a26d-0ed8c7af0224
+
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/tutorials/assets/planes.png">
 
 ## Curves

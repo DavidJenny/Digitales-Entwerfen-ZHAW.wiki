@@ -1,5 +1,5 @@
 Welcome to the "Digitales Entwerfen @ZHAW" Wiki page! 
-Here you can find a learning path for digital design in architecture.
+Here you can find a learning path for Rhino / Grasshopper / Python for architecture.
 
 Contents:
 

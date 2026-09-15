@@ -1,7 +1,8 @@
 > Additional learning materials and references
 
-# Installation
+# Installation and Support
 * Download your free trial version of Rhino / GH here: https://www.rhino3d.com/en/download/
+* Rhino Support and Resources: https://www.rhino3d.com/support/
 
 # Tutorials
 * [Computational Design for (Industrial) Designers using Rhino Grasshopper, TU Delft](https://interactivetextbooks.tudelft.nl/rhino-grasshopper/Grasshopper_Rhino_course/intro.html)

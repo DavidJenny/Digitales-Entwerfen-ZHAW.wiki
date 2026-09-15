@@ -28,3 +28,7 @@ https://github.com/user-attachments/assets/ed984f5a-ae3f-42bd-a26d-0ed8c7af0224
 # Curves
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/curves.png">
+
+# Surfaces
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/surfaces.png"> 

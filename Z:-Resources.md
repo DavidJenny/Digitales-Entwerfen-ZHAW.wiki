@@ -6,4 +6,4 @@
 # Tutorials
 * [Computational Design for (Industrial) Designers using Rhino Grasshopper, TU Delft](https://interactivetextbooks.tudelft.nl/rhino-grasshopper/Grasshopper_Rhino_course/intro.html)
 * [Academic Platform for Teaching Materials, Gramazio Kohler Research, ETH Zurich](https://gramaziokohler.arch.ethz.ch/teaching-materials)
-* [Rhino Learning Materials](https://www.rhino3d.com/learn/?query=kind:%20all&modal=null)
+* [Rhino and GH Learning Materials](https://www.rhino3d.com/learn/?query=kind:%20all&modal=null)

@@ -1,5 +1,5 @@
-> Additional learning material
+> Additional learning materials and links
 
-# Tutorial sites
-* [TU Delft - Computational Design for (Industrial) Designers using Rhino Grasshopper](https://interactivetextbooks.tudelft.nl/rhino-grasshopper/Grasshopper_Rhino_course/intro.html)
-* [Gramazio Kohler Research - Academic Platform for Teaching Materials](https://gramaziokohler.arch.ethz.ch/teaching-materials)
+# Tutorials
+* [Computational Design for (Industrial) Designers using Rhino Grasshopper, TU Delft](https://interactivetextbooks.tudelft.nl/rhino-grasshopper/Grasshopper_Rhino_course/intro.html)
+* [Academic Platform for Teaching Materials, Gramazio Kohler Research, ETH Zurich](https://gramaziokohler.arch.ethz.ch/teaching-materials)

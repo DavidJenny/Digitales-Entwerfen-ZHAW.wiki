@@ -3,7 +3,7 @@ Here you can find a learning path for Rhino / Grasshopper / Python for architect
 
 Contents:
 
-* [B: Introduction to Rhino / Grasshopper Interface](B: Introduction to Rhino / Grasshopper Interface)
+* [Introduction to Rhino / Grasshopper Interface](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/B:-Introduction-to-Rhino---Grasshopper-Interface)
   * ...
   * ...
  

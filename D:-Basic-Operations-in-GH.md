@@ -47,13 +47,6 @@ https://github.com/user-attachments/assets/ed984f5a-ae3f-42bd-a26d-0ed8c7af0224
 
 ## Curves
 
-| Type  | Description |
-| ------------- | ------------- |
-| Line | Formed by connecting 2 points. |
-| Polylines / Degree 1 Curves  | Formed by straight segments connecting points directly from start to finish. |
-| Interpolated Curve  | Smooth curve calculated to pass directly through a user-defined series of input points. |
-| NURBS Curve | A flexible mathematical curve defined by a degree, a set of weighted control points, and a knot vector. |
-
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/curves.png">
 
 ## Surfaces

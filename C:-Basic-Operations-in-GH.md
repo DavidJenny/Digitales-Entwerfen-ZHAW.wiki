@@ -3,7 +3,6 @@
 Here you can find a summary of basic Grasshopper operations.
 ````
 
-
 ## Data inputs
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/data_inputs.png"> 
@@ -15,11 +14,10 @@ https://github.com/user-attachments/assets/ec00db05-74f5-49e8-96a4-be11449909b6
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/basic_geometry.png"> 
 
 ## Vectors
-````
-A vector is a quantity that has both size and direction._- Cambridge Dictionary _
-In Grasshopper, vectors are controlled through a **direction **controlled with coordinates and a **length** (or amplitude).
-They are used to move elements around the modelling space.
-````
+
+> A vector is a quantity that has both size and direction. _- Cambridge Dictionary _
+> In Grasshopper, vectors are controlled through a **direction **controlled with coordinates and a **length** (or amplitude).
+> They are used to move elements around the modelling space.
 
 https://github.com/user-attachments/assets/b76f3e97-024a-4003-843f-c53b0332870f
 
@@ -27,11 +25,18 @@ https://github.com/user-attachments/assets/b76f3e97-024a-4003-843f-c53b0332870f
 
 ## Planes
 
+> Planes can be thought of as a zero-based, one-dimensional list containing four elements: the plane’s **origin** (point3D), the plane’s **X axis direction** (vector3d), the plane’s **Y axis direction** (vector3d), and the plane’s **Z axis direction** (vector3d) _(Rhino Developer Forum)_
+>
+> This information can get extracted from them, and they can be manipulated with movement and rotation. 
+>
+> Planes are helpful to use as the base for the creation of geometry.
+
 ### plane modification
 
 https://github.com/user-attachments/assets/6decad08-02a5-4bf5-a631-04da1fa61d64
 
 ### planes + lines
+> Planes can also be created along lines and curves.
 
 https://github.com/user-attachments/assets/ed984f5a-ae3f-42bd-a26d-0ed8c7af0224
 
@@ -39,8 +44,17 @@ https://github.com/user-attachments/assets/ed984f5a-ae3f-42bd-a26d-0ed8c7af0224
 
 ## Curves
 
+| Type  | Description |
+| ------------- | ------------- |
+| Line | Formed by connecting 2 points. |
+| Polylines / Degree 1 Curves  | Formed by straight segments connecting points directly from start to finish. |
+| Interpolated Curve  | Smooth curve calculated to pass directly through a user-defined series of input points. |
+| NURBS Curve | A flexible mathematical curve defined by a degree, a set of weighted control points, and a knot vector. |
+
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/curves.png">
 
 ## Surfaces
+
+>  A surface in Rhino refers to an infinitely thin, infinitely flexible, mathematically-defined digital membrane. _(https://docs.mcneel.com/)_
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/surfaces.png"> 

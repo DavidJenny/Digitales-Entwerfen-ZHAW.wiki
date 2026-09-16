@@ -2,9 +2,6 @@
 ````
 Here you can find a summary of basic Grasshopper operations.
 ````
-## Component logic
-
-<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/component_logic.png"> 
 
 ## Data inputs
 

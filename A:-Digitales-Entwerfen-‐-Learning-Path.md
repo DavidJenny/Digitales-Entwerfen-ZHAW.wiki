@@ -11,8 +11,15 @@ Contents:
   * ...
 
 * Basic Operations in GH
-  * ...
-  * ...
+  * Component logic
+  * Data inputs
+  * Primitives
+  * Vectors
+  * Planes
+    * plane modification
+    * planes + lines
+  * Curves
+  * Surfaces
 
 
 

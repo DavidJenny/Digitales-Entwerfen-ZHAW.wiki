@@ -46,6 +46,8 @@
 ### Views
 
 The views are useful for visualizing geometry from specific angles.
-> To visualize all the active views `Control+M` or different layout options can be selected clicking `View Port Layout`
+> To visualize all the active views `Control+M` or different layout options can be selected clicking `View Port Layout` in the `viewport menu`
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoInterface_VisualizeViews.png">
 
 ## Grasshopper Interface

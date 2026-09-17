@@ -8,11 +8,11 @@ Contents:
   * [Grasshopper Interface](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/B:-Introduction-to-Rhino---Grasshopper-Interface#grasshopper-interface)
 
 * Basic Operations Rhino
-  * 
+  * ...
 
 * Basic Operations in GH
-  * 
-  * 
+  * ...
+  * ...
 
 
 

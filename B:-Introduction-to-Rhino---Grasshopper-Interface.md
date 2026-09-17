@@ -99,5 +99,5 @@ The views are useful for visualizing geometry from specific angles.
 Images and tables with "*" are sourced from other websites.
 ````
 Websites:
-- [Mcneel Interface Explanation](https://wiki.mcneel.com/labs/explicithistory/interfaceexplained)
+- [McNeel Interface Explanation](https://wiki.mcneel.com/labs/explicithistory/interfaceexplained)
 - [Digital Design Methods webpage (ethz)](https://ddm.arch.ethz.ch/docs/tutorial/grasshopper-basics/interface)

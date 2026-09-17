@@ -10,3 +10,9 @@
 * [Rhino and GH Learning Materials](https://www.rhino3d.com/learn/?query=kind:%20all&modal=null)
   - [Rhino Objects Guide](https://www.rhino3d.com/docs/guides/user-guide/objects/)
 * [Guides for Programming for Rhino and Grasshopper](https://developer.rhino3d.com/guides/)
+
+# Projects (Research and Practice)
+* ...
+
+# Theory and Texts
+* ...

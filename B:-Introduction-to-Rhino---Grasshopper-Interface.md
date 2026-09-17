@@ -1,6 +1,4 @@
-````
-Here you can find an introduction to the Rhino and Grasshopper interface.
-````
+> Here you can find an introduction to the Rhino and Grasshopper interface.
 
 ## Rhino Interface
 
@@ -18,7 +16,7 @@ Here you can find an introduction to the Rhino and Grasshopper interface.
 | status bar | Information about the position of the cplane, pointer coordinates and selection functions. (more information in the table below) |
 | panels | Control panels (more can be added from "Windows". |
 
-### Status bar functions
+### Status Bar Functions
 
 | Button | Description |
 | ------ | ----------- | 
@@ -37,3 +35,17 @@ Here you can find an introduction to the Rhino and Grasshopper interface.
 | Record History | Click the Record History pane to toggle history recording on/off state. | 
 | Filter | Click the Filter pane to open the Selection Filter control. | 
 | Info | Click the Info pane to display information about the current Rhino session. The Info pane cycles through the list of specified categories. | 
+
+### Display Modes
+
+> The display modes can be selected from the `viewport menu`.
+> The view can be exported with the command `ViewCaptureToFile` and can be copied to the clipboard with the command `ViewCaptureToClipboard`
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoInterface_DisplayModes.png">
+
+### Views
+
+The views are useful for visualizing geometry from specific angles.
+> To visualize all the active views `Control+M` or different layout options can be selected clicking `View Port Layout`
+
+## Grasshopper Interface

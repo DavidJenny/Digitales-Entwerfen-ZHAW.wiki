@@ -21,4 +21,4 @@
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Curves.png">
 
-### Surface
+### Surfaces

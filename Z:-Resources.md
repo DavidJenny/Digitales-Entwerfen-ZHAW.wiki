@@ -11,7 +11,7 @@
   - [Rhino Objects Guide](https://www.rhino3d.com/docs/guides/user-guide/objects/)
 * [Guides for Programming for Rhino and Grasshopper](https://developer.rhino3d.com/guides/)
 
-# Projects (Research and Practice)
+# Projects from Research and Practice
 * ...
 
 # Theory and Texts

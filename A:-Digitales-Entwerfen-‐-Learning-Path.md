@@ -7,19 +7,18 @@ Contents:
   * [Rhino Interface](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/B:-Introduction-to-Rhino---Grasshopper-Interface#rhino-interface)
   * [Grasshopper Interface](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/B:-Introduction-to-Rhino---Grasshopper-Interface#grasshopper-interface)
 
-* Basic Operations Rhino
-  * ...
+* [C: Basic Operations in Rhino](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/C:-Basic-Operations-in-Rhino)
+  * [Coordinate System](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/C:-Basic-Operations-in-Rhino#coordinate-system)
+  * [Points and Curves](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/C:-Basic-Operations-in-Rhino#points-and-curves)
+  * [Surfaces](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/C:-Basic-Operations-in-Rhino#surfaces)
 
-* Basic Operations in GH
-  * Component logic
-  * Data inputs
-  * Primitives
-  * Vectors
-  * Planes
-    * plane modification
-    * planes + lines
-  * Curves
-  * Surfaces
-
-
-
+* [D: Basic Operations in GH](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/D:-Basic-Operations-in-GH)
+  * [Component logic](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/D:-Basic-Operations-in-GH#component-logic)
+  * [Data inputs](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/D:-Basic-Operations-in-GH#data-inputs)
+  * [Primitives](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/D:-Basic-Operations-in-GH#primitives)
+  * [Vectors](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/D:-Basic-Operations-in-GH#vectors)
+  * [Planes](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/D:-Basic-Operations-in-GH#planes)
+    * [plane modification](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/D:-Basic-Operations-in-GH#plane-modification)
+    * [planes + lines](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/D:-Basic-Operations-in-GH#planes--lines)
+  * [Curves](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/D:-Basic-Operations-in-GH#curves)
+  * [Surfaces](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/D:-Basic-Operations-in-GH#surfaces)

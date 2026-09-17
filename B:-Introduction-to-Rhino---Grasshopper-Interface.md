@@ -18,7 +18,7 @@ Here you can find an introduction to the Rhino and Grasshopper interface.
 | status bar | Information about the position of the cplane, pointer coordinates and selection functions. (more information in the table below) |
 | panels | Control panels (more can be added from "Windows". |
 
-# Status bar functions
+### Status bar functions
 
 | Button | Description |
 | ------ | ----------- | 

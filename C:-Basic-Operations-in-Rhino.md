@@ -1,12 +1,17 @@
-### Coordinate System
+
 <details>
-<summary> info </summary>
+<summary>
+
+### Coordinate System
+</summary>
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_CoordinateSystem.png">
 </details>
 
-### Points and Curves
 <details>
-<summary> open </summary>
+<summary>
+
+### Points and Curves
+</summary>
 
 #### Curve Types
 > Rhino has multiple types of curves available, which have different characteristics.

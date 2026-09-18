@@ -33,7 +33,7 @@
 
 > Curves can be `Rebuild` to add or remove _control points_ and modify the _degree_.
 
-<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Rebuild.png">
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Rebuild+Explode.png">
 
 #### Other Curve Based Geometries
 
@@ -44,5 +44,5 @@
 </details>
 
 ### Surfaces
-
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Surfaces.png">
 

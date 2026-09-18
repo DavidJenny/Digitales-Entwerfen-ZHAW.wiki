@@ -1,7 +1,12 @@
 ### Coordinate System
+<details>
+<summary> info </summary>
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_CoordinateSystem.png">
+</details>
 
 ### Points and Curves
+<details>
+<summary> open </summary>
 
 #### Curve Types
 > Rhino has multiple types of curves available, which have different characteristics.
@@ -31,5 +36,8 @@
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Curves.png">
 
+</details>
+
 ### Surfaces
+
 

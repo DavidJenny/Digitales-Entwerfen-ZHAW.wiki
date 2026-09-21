@@ -49,10 +49,14 @@
 ### Surfaces
 </summary>
 
-> Rhino creates surfaces using mathematically defined, infinitely thin and flexible NURBS (Non-Uniform Rational B-Splines) geometry. </b>
+> Rhino creates surfaces using mathematically defined, infinitely thin and flexible NURBS (Non-Uniform Rational B-Splines) geometry.
+>
 > Surfaces can be open or closed.
 
 ### Open Surfaces
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Surfaces.png">
+
+### Closed Surfaces
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_ClosedSurfaces.png">
 </summary>
 </details>

@@ -2,21 +2,38 @@
 ````
 Here you can find a summary of basic Grasshopper operations.
 ````
-## Component logic
+<details>
+<summary>
 
+## Component logic
+</summary>
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/component_logic.png"> 
+</details>
+
+<details>
+<summary>
 
 ## Data inputs
-
+</summary>
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/data_inputs.png"> 
+</details>
+
+<details>
+<summary>
 
 ## Primitives
+</summary>
 
 https://github.com/user-attachments/assets/ec00db05-74f5-49e8-96a4-be11449909b6
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/basic_geometry.png"> 
+</details>
+
+<details>
+<summary>
 
 ## Vectors
+</summary>
 
 > A vector is a quantity that has both size and direction. _- Cambridge Dictionary _
 > In Grasshopper, vectors are controlled through a **direction **controlled with coordinates and a **length** (or amplitude).
@@ -25,8 +42,13 @@ https://github.com/user-attachments/assets/ec00db05-74f5-49e8-96a4-be11449909b6
 https://github.com/user-attachments/assets/b76f3e97-024a-4003-843f-c53b0332870f
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/vectors.png">
+</details>
+
+<details>
+<summary>
 
 ## Planes
+</summary>
 
 > Planes can be thought of as a zero-based, one-dimensional list containing four elements: the plane’s **origin** (point3D), the plane’s **X axis direction** (vector3d), the plane’s **Y axis direction** (vector3d), and the plane’s **Z axis direction** (vector3d) _(Rhino Developer Forum)_
 >
@@ -35,7 +57,6 @@ https://github.com/user-attachments/assets/b76f3e97-024a-4003-843f-c53b0332870f
 > Planes are helpful to use as the base for the creation of geometry.
 
 ### plane modification
-
 https://github.com/user-attachments/assets/6decad08-02a5-4bf5-a631-04da1fa61d64
 
 ### planes + lines
@@ -44,8 +65,14 @@ https://github.com/user-attachments/assets/6decad08-02a5-4bf5-a631-04da1fa61d64
 https://github.com/user-attachments/assets/ed984f5a-ae3f-42bd-a26d-0ed8c7af0224
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/planes.png">
+</details>
+
+<details>
+<summary>
 
 ## Curves
+</summary>
+
 | Type  | Description |
 | ------------- | ------------- |
 | Line | Formed by connecting 2 points. |
@@ -54,9 +81,15 @@ https://github.com/user-attachments/assets/ed984f5a-ae3f-42bd-a26d-0ed8c7af0224
 | NURBS Curve | A flexible mathematical curve defined by a degree, a set of weighted control points, and a knot vector. |
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/curves.png">
+</details>
+
+<details>
+<summary>
 
 ## Surfaces
+</summary>
 
 >  A surface in Rhino refers to an infinitely thin, infinitely flexible, mathematically-defined digital membrane. _(https://docs.mcneel.com/)_
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/surfaces.png"> 
+</details>

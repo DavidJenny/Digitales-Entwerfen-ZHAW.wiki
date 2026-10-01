@@ -16,7 +16,7 @@
 #### Curve Types
 > Rhino has multiple types of curves available, which have different characteristics.
 
-<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Points%2BCurves.png">
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Points+Curves.png">
 
 #### Control Points and Knots
 > The `control points` and `knots` also define the shape of the curve and respond differently depending on the degree of the curve.

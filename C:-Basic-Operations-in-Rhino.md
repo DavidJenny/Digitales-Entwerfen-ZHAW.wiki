@@ -37,7 +37,7 @@
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Rebuild+Explode.png">
 
-#### Other Curve Based Geometries
+#### Other Curve-Based Geometries
 
 > It is also possible to make `Arc`, `Circle`, `Polygon`, `Rectangle`, `Ellipse`, `Parabola`... Among other curve-based geometries.
 
@@ -58,7 +58,21 @@
 ### Open Surfaces
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Surfaces.png">
 
-### Closed Surfaces
-<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_ClosedSurfaces.png">
+### Closed Surfaces or Solids
+
+> The faces can also be selected using `ExtractSrf'.
+>
+> Surfaces can be closed using `Cap` when the hole is planar.
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Solids_Cap+Extract.png">
+
+> There are multiple _primitives_ (basic shapes) available in Rhino. These can be created using their respective commands.
+> There is also the option of creating `Extrusion`s, modifying the position of the faces using `PushPull` or creating a `Shell` from an existing geometry.
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Solids.png">
+
+> _Boolean Operations_ allow merging `BooleanUnion`, extracting `BooleanDifference`, extracting the intersection `BooleanIntersection`, and splitting `BooleanSplit` between 2 geometries.
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Solids_Booleans.png">
 </summary>
 </details>

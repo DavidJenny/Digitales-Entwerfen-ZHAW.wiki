@@ -8,6 +8,17 @@ Here you can find a summary of basic Grasshopper operations.
 ## Component logic
 </summary>
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/component_logic.png"> 
+
+> With a _right click_ on the components it is possible to select to access multiple control options.
+
+| Option  | Description |
+| ------------- | ------------- |
+| `Preview` | Turn visualization on or off. |
+| `Enable` | Activate or deactivate the component. |
+| `Bake` | Import the geometry to Rhino. |
+| `Help` | Get more information about the component. |
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/RhinoInterface_RightClick.png"> 
 </details>
 
 <details>

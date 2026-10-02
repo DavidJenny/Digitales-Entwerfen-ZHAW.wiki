@@ -5,7 +5,7 @@ Here you can find a summary of basic Grasshopper operations.
 <details>
 <summary>
 
-## Component logic
+## <img src="https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/grasshopper.png" width="30"> Component logic
 </summary>
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/component_logic.png"> 
 
@@ -14,7 +14,7 @@ Here you can find a summary of basic Grasshopper operations.
 <details>
 <summary>
 
-## Data inputs
+## <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/input_button.png" height="40"> Data inputs
 </summary>
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/data_inputs.png"> 
 </details>
@@ -22,7 +22,7 @@ Here you can find a summary of basic Grasshopper operations.
 <details>
 <summary>
 
-## Primitives
+## <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/primitives_button.png" height="40"> Primitives
 </summary>
 
 https://github.com/user-attachments/assets/ec00db05-74f5-49e8-96a4-be11449909b6
@@ -33,7 +33,7 @@ https://github.com/user-attachments/assets/ec00db05-74f5-49e8-96a4-be11449909b6
 <details>
 <summary>
 
-## Vectors
+## <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/vector_button.png" height="40"> Vectors
 </summary>
 
 > A vector is a quantity that has both size and direction. _- Cambridge Dictionary _

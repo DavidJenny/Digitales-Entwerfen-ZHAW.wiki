@@ -71,7 +71,7 @@
 
 ## Closed Surfaces or Solids
 
-> The faces can also be selected using `ExtractSrf'.
+> The faces can also be selected using `ExtractSrf`.
 >
 > Surfaces can be closed using `Cap` when the hole is planar.
 

@@ -1,7 +1,10 @@
 > Here you can find an introduction to the Rhino and Grasshopper interface.
 
-## Rhino Interface
+<details>
+<summary>
 
+## <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzwHfTD1fk8qq4CQUc0KzsfMLavVtTFfXQFr68XwxOuwo3rPHwW5gcdLAB&s=10" width="30"> Rhino Interface
+</summary>
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/RhinoInterface.png"> 
 
 | Area | Description |
@@ -16,12 +19,16 @@
 | Status bar | Information about the position of the cplane, pointer coordinates and selection functions. (more information in the table below) |
 | Panels | Control panels (more can be added from "Windows". |
 
+***
+
 ### Actions
 
 > The buttons for the actions to move around the modelling space are located in the `Standard` tab of the`toolbar`.
 > The shortcut information appears when hovering over them.
 
 <img src="https://ddm.arch.ethz.ch/_next/image?url=%2F_next%2Fstatic%2Fimmutable%2Fmedia%2FrhinoToolPrompt.2zisk26-ob21s.png&w=3840&q=75"> *
+
+***
 
 ### Status Bar Functions
 
@@ -43,12 +50,16 @@
 | Filter | Click the Filter pane to open the Selection Filter control. | 
 | Info | Click the Info pane to display information about the current Rhino session. The Info pane cycles through the list of specified categories. | *
 
+***
+
 ### Display Modes
 
 > The display modes can be selected from the `viewport menu`.
 > The view can be exported with the command `ViewCaptureToFile` and can be copied to the clipboard with the command `ViewCaptureToClipboard`
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoInterface_DisplayModes.png">
+
+***
 
 ### Views
 
@@ -57,7 +68,14 @@ The views are useful for visualizing geometry from specific angles.
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoInterface_VisualizeViews.png">
 
-## Grasshopper Interface
+</details>
+
+<details>
+<summary>
+
+## <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPEUz7hhxH7D7FMuPKRzjuL3OPqExEa_t54A4eQcBUfg&s=10" width="30"> Grasshopper Interface
+
+</summary>
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/GrasshopperInterface.png">
 
@@ -72,7 +90,9 @@ The views are useful for visualizing geometry from specific angles.
 
 > Components can be dragged from the component buttons in the `Canvas toolbar` or searched by _double-right-clicking_ in the `Canvas`.
 
-### Tool bar 
+***
+
+### Toolbar 
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/GrasshopperInterface_Toolbar.png">
 
@@ -95,6 +115,8 @@ The views are useful for visualizing geometry from specific angles.
 | Preview settings | Control of preview colors. |
 | Preview mesh quality | Control for the quality of the mesh. |
 
+***
+
 ### Component control
 > With a _right click_ on the components it is possible to select to access multiple control options.
 
@@ -106,6 +128,7 @@ The views are useful for visualizing geometry from specific angles.
 | `Help` | Get more information about the component. |
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/RhinoInterface_RightClick.png"> 
+</details>
 
 ````
 Images and tables with "*" are sourced from other websites.

@@ -48,7 +48,7 @@ https://github.com/user-attachments/assets/b76f3e97-024a-4003-843f-c53b0332870f
 <details>
 <summary>
 
-## Planes
+## <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/plane_button.png" height="40"> Planes
 </summary>
 
 > Planes can be thought of as a zero-based, one-dimensional list containing four elements: the plane’s **origin** (point3D), the plane’s **X axis direction** (vector3d), the plane’s **Y axis direction** (vector3d), and the plane’s **Z axis direction** (vector3d) _(Rhino Developer Forum)_
@@ -71,7 +71,7 @@ https://github.com/user-attachments/assets/ed984f5a-ae3f-42bd-a26d-0ed8c7af0224
 <details>
 <summary>
 
-## Curves
+## <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/curves_button.png" height="40"> Curves
 </summary>
 
 | Type  | Description |
@@ -87,7 +87,7 @@ https://github.com/user-attachments/assets/ed984f5a-ae3f-42bd-a26d-0ed8c7af0224
 <details>
 <summary>
 
-## Surfaces
+## <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/surface_button.png" height="40"> Surfaces
 </summary>
 
 >  A surface in Rhino refers to an infinitely thin, infinitely flexible, mathematically-defined digital membrane. _(https://docs.mcneel.com/)_

@@ -22,3 +22,9 @@ Contents:
     * [planes + lines](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/D:-Basic-Operations-in-GH#planes--lines)
   * [Curves](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/D:-Basic-Operations-in-GH#curves)
   * [Surfaces](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/D:-Basic-Operations-in-GH#surfaces)
+
+* [Z: Resources](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/Z:-Resources)
+  * [Installation and Support](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/Z:-Resources#installation-and-support)
+  * [Tutorials and Guides](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/Z:-Resources#tutorials-and-guides)
+  * [Projects: Research and Practice](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/Z:-Resources#projects-from-research-and-practice)
+  * [Theory and Texts](https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/wiki/Z:-Resources#theory-and-texts)

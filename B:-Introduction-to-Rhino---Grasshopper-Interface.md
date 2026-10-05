@@ -34,6 +34,8 @@ Here you can find an introduction to the Rhino and Grasshopper interface.
 
 ### Status Bar Functions
 
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoInterface_StatusBar.png">
+
 | Button | Description |
 | ------ | ----------- | 
 | CPlane/World | The construction plane/world coordinates toggle. |
@@ -65,10 +67,20 @@ Here you can find an introduction to the Rhino and Grasshopper interface.
 
 ### Views
 
-The views are useful for visualizing geometry from specific angles.
-> To visualize all the active views `Control+M` or different layout options can be selected clicking `View Port Layout` in the `viewport menu`.
+> The views are useful for visualizing geometry from specific angles.
+> 
+> You can visualize all the active views by pressing `Control+M` or _double click_ on the _viewport menu_.
+>
+> _Right click_ on the `viewport menu` allows to select between view types and view orientations.
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoInterface_VisualizeViews.png">
+
+***
+
+### Layers
+
+> Geometry can be assigned to different _layers_. This can be done by selecting the geometry + `right-click` on the layer to assign.
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/GrasshopperInterface_Layers.png">
 
 </details>
 

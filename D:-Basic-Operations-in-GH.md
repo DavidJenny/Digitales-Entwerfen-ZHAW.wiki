@@ -94,3 +94,15 @@ https://github.com/user-attachments/assets/ed984f5a-ae3f-42bd-a26d-0ed8c7af0224
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/surfaces.png"> 
 </details>
+
+<details>
+<summary>
+
+## <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/array_button.png" height="40"> Arrays
+</summary>
+
+> `Arrays` allow aligning and multiplying geometry in different ways. The components also provide the the _transformation_ or _vector_ information.
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/RhinoBasics_Arrays.png">
+
+</details>

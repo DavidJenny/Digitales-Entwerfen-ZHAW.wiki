@@ -157,6 +157,7 @@ Here you can find an introduction to the Rhino and Grasshopper interface.
 > More information on Plug-ins can be found in [Food4Rhino](https://www.food4rhino.com/en).
 
 </details>
+
 _Images and tables with "*" are sourced from other websites._
 
 Websites:

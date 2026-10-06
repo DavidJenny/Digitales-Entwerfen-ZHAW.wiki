@@ -10,12 +10,14 @@ Here you can find more information on the use of lists and trees in Grasshopper.
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/DataStruture_Trees-explanation.png">
 
+***
 ### List manipulation
 
 > There are different options for extracting information and modifying the order of `Lists`.
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/DataStruture_Lists.png">
 
+***
 ### Tree manipulation
 
 > There are also multiple options to extract information from a `Tree`.

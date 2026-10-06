@@ -1,4 +1,6 @@
-> Additional learning materials and references
+````
+Here you can find additional learning materials and references
+````
 
 # Installation and Support
 * [Download your free trial version of Rhino / GH here](https://www.rhino3d.com/en/download/)

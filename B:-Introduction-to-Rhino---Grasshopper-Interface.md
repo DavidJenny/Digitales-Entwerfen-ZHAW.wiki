@@ -150,7 +150,7 @@ Here you can find an introduction to the Rhino and Grasshopper interface.
 ## <img width="30" src="https://github.com/user-attachments/assets/c8227aa2-da6e-40be-8028-ba408e6cdc25"> Plug-Ins
 </summary>
 
-> It is possible to add additional functions to Grasshopper using plug-ins. These can be installed using the `Package Manager`, which appears when typing in Rhino. When installed, the Plug-ins will appear alongside the other Grasshopper commands.
+> It is possible to add additional functions to Grasshopper using plug-ins. These can be installed using the `Package Manager`, which appears when typing in Rhino. When installed, the Plug-ins will appear alongside the other Grasshopper commands or on the _Menu_ bar of Rhino.
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/GrasshopperInterface_PlugIns.png">
 

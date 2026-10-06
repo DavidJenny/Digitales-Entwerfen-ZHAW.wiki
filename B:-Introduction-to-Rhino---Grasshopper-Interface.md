@@ -147,7 +147,7 @@ Here you can find an introduction to the Rhino and Grasshopper interface.
 <details>
 <summary>
 
-## Plug-Ins
+## <img width="30" src="https://github.com/user-attachments/assets/c8227aa2-da6e-40be-8028-ba408e6cdc25"> Plug-Ins
 </summary>
 
 > It is possible to add additional functions to Grasshopper using plug-ins. These can be installed using the `Package Manager`, which appears when typing in Rhino. When installed, the Plug-ins will appear alongside the other Grasshopper commands.
@@ -156,9 +156,9 @@ Here you can find an introduction to the Rhino and Grasshopper interface.
 
 > More information on Plug-ins can be found in [Food4Rhino](https://www.food4rhino.com/en).
 
-````
-Images and tables with "*" are sourced from other websites.
-````
+</details>
+_Images and tables with "*" are sourced from other websites._
+
 Websites:
 - [McNeel Interface Explanation](https://wiki.mcneel.com/labs/explicithistory/interfaceexplained)
 - [Digital Design Methods webpage (ethz)](https://ddm.arch.ethz.ch/docs/tutorial/grasshopper-basics/interface)

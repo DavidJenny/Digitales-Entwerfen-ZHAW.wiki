@@ -95,7 +95,9 @@ https://github.com/user-attachments/assets/ed984f5a-ae3f-42bd-a26d-0ed8c7af0224
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/GrasshopperBasics_Surface_Evaluate.png">
 
-These are some **Surface** operations.
+***
+
+> These are some **Surface** operations available.
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/surfaces.png"> 
 </details>

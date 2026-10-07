@@ -1,7 +1,8 @@
+> Here you can find a summary of basic Grasshopper operations.
+>
+> Additional information on the use of specific components can be found in [Grasshopper Docs](https://grasshopperdocs.com/categories/core-grasshopper.html).
+>
 
-````
-Here you can find a summary of basic Grasshopper operations.
-````
 <details>
 <summary>
 

@@ -90,7 +90,12 @@ https://github.com/user-attachments/assets/ed984f5a-ae3f-42bd-a26d-0ed8c7af0224
 ## <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/surface_button.png" height="40"> Surfaces
 </summary>
 
->  A surface in Rhino refers to an infinitely thin, infinitely flexible, mathematically-defined digital membrane. _(https://docs.mcneel.com/)_
+> It is also possible to `Evaluate Surface` and extract `Iso Curve` in Grasshopper.
+> `Evaluate Surface` allows extracting information: position, frame, and orientations (_Normal_, _U direction_, _V direction_) at a specific parameter.
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/GrasshopperBasics_Surface_Evaluate.png">
+
+These are some **Surface** operations.
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/surfaces.png"> 
 </details>

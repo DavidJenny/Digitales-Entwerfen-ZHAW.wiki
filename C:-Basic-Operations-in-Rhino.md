@@ -39,7 +39,7 @@
 ***
 ### Rebuild and Explode
 
-> The _control points_ and _degree_ of the curves can be modified using `Rebuild`.
+> The **control points** and **degree** of the curves can be modified using `Rebuild`.
 >
 > It is also possible to separate curves and polylines using `Explode`.
 
@@ -67,7 +67,7 @@
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Surfaces-Isocurves.png">
 
-> NURBS surfaces can be _open_ or _closed_.
+> NURBS surfaces can be **open** or **closed**.
 
 ## Open Surfaces
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Surfaces.png">
@@ -82,12 +82,12 @@
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Solids_Cap+Extract.png">
 
-> There are multiple _primitives_ (basic shapes) available in Rhino. These can be created using their respective commands.
+> There are multiple **Primitives** (basic shapes) available in Rhino. These can be created using their respective commands.
 > There is also the option of creating `Extrusion`s, modifying the position of the faces using `PushPull` or creating a `Shell` from an existing geometry.
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Solids.png">
 
-> _Boolean Operations_ allow merging `BooleanUnion`, extracting `BooleanDifference`, extracting the intersection `BooleanIntersection`, and splitting `BooleanSplit` between 2 geometries.
+> **Boolean Operations** allow merging `BooleanUnion`, extracting `BooleanDifference`, extracting the intersection `BooleanIntersection`, and splitting `BooleanSplit` between 2 geometries.
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Solids_Booleans.png">
 

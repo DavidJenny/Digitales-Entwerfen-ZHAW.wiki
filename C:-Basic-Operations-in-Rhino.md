@@ -1,3 +1,6 @@
+> Here you can find a summary of basic Rhino operations.
+> 
+> Additional information on specific commands can be found in [Mcneel Docs](https://docs.mcneel.com/rhino/8/help/en-us/information/welcome_to_rhinoceros.htm).
 
 <details>
 <summary>
@@ -86,6 +89,10 @@
 > There is also the option of creating `Extrusion`s, modifying the position of the faces using `PushPull` or creating a `Shell` from an existing geometry.
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Solids.png">
+
+***
+
+## Boolean Operations
 
 > **Boolean Operations** allow merging `BooleanUnion`, extracting `BooleanDifference`, extracting the intersection `BooleanIntersection`, and splitting `BooleanSplit` between 2 geometries.
 

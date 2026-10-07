@@ -19,7 +19,7 @@
 </summary>
 
 ### Curve Types
-> Rhino has multiple types of curves available, which have different characteristics.
+> Rhino has multiple **types** of curves available, which have different characteristics.
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Points+Curves.png">
 
@@ -61,8 +61,13 @@
 ## <img src="https://docs.mcneel.com/rhino/8/help/en-us/image/command_icons/srfpt.png" width="30">  Surfaces
 </summary>
 
-> Rhino creates surfaces using mathematically defined, infinitely thin and flexible NURBS (Non-Uniform Rational B-Splines) geometry.
-> Surfaces can be _open_ or _closed_.
+> Rhino creates surfaces using mathematically defined, infinitely thin and flexible **NURBS** (Non-Uniform Rational B-Splines) geometry.
+>
+> NURBS surfaces have a direction and contain **Iso-Curves** in the 2 directions of the grid (**U** and **V**). It is possible to reduce or increase the quantity of iso-curves with the `Rebuild` command, it is also possible to extract them from specific places using the command `ExtractIsocurve`.
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Surfaces-Isocurves.png">
+
+> NURBS surfaces can be _open_ or _closed_.
 
 ## Open Surfaces
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/RhinoBasics_Surfaces.png">

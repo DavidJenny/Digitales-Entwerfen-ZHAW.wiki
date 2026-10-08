@@ -83,6 +83,11 @@ https://github.com/user-attachments/assets/ed984f5a-ae3f-42bd-a26d-0ed8c7af0224
 | NURBS Curve | A flexible mathematical curve defined by a degree, a set of weighted control points, and a knot vector. |
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/curves.png">
+
+> It is possible to divide curves by **quantity of points** or by **distance**.
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/GrasshopperBasics_Curve_Division.png">
+
 </details>
 
 <details>

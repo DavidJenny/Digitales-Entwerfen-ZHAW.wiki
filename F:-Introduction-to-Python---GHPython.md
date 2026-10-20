@@ -51,4 +51,19 @@ The `out` output functions as a **Standard Output/Error** parameter option. It d
 
 </details>
 
+<details>
+<summary>
+
+## Basic functions
+
+</summary>
+
+### Mathematical operations
+
+Any type of mathematical operations can be carried in Python.
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Math1.png" width="500">
+
+</details>
+
 Some of the images and information included in this section come from the [Rhino Developer Documentation](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/) website.

@@ -20,11 +20,13 @@
 
 </summary>
 
-> The `Inputs` can be **added** by zooming in on the component and clicking on the addition signs, **renamed** by double-clicking and adding the name in the text section.
->
-> Different **Type Hints** and **Access** options can also be selected. This will modify how the input will be processed by the component.
->
-> **Type Hints** are used to select types of elements. This includes _booleans_, _Point3D_, _Plane_, _string_ and other elements types available in Grasshopper.
+The `Inputs` can be **added** by zooming in on the component and clicking on the addition signs, and **renamed** by double-clicking and writing the name in the available text section.
+
+### Input modification
+
+Different **Type Hints** and **Access** options are available. This will modify how the input will be processed by the component.
+
+**Type Hints** are used to select types of elements. This includes _booleans_, _Point3D_, _Plane_, _string_, and other element types available in Grasshopper.
 
 The **Access** types available are:
 | Access  | Description |
@@ -35,8 +37,13 @@ The **Access** types available are:
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Inputs.png"> 
 
-> The `out` output functions as a **Standard Output/Error** parameter option. It displays the information that is **printed**, the **errors** or the type of information generated while running the code.
+### out
 
+The `out` output functions as a **Standard Output/Error** parameter option. It displays the information that is **printed** with `print()`, the **errors**, and other information generated while running the code. It can also be **disabled** by double-clicking on the output and deselecting the _out_ option.
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Out.png"> 
+
+> `print()` is a common function in Python. It is used to print a specified message on the screen. It is useful to visualize any type of information used in the code.
 
 </details>
 

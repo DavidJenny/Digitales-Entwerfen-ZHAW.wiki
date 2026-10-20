@@ -22,6 +22,8 @@
 
 The `Inputs` can be **added** by zooming in on the component and clicking on the addition signs, and **renamed** by double-clicking and writing the name in the available text section.
 
+***
+
 ### Input modification
 
 Different **Type Hints** and **Access** options are available. This will modify how the input will be processed by the component.
@@ -36,6 +38,8 @@ The **Access** types available are:
 | Tree | The data will be treated as a GH tree. The data structure will be kept. |
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Inputs.png"> 
+
+***
 
 ### out
 

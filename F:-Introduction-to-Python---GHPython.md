@@ -16,7 +16,7 @@
 <details>
 <summary>
 
-## Inputs & Outputs
+## <img src="https://developer.rhino3d.com/guides/scripting/scripting-gh-python/python3-component-params-zui.png" width="200"> Inputs & Outputs
 
 </summary>
 

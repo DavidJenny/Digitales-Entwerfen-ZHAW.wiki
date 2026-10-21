@@ -86,9 +86,8 @@ subtotal = amount * unit_price
 total = subtotal * (1 - discount)
 print(total)
 
-__
-returns:
-0.9
+>> returns:
+>> 0.9
 ````
 
 ****
@@ -109,7 +108,57 @@ Here are some common arithmetic operators:
 
 ****
 
+#### Number types
 
+As in Grasshopper, the values can be specified as **integers** (`int`) or **floats** (`float`). Some functions require one or the other type; integers are also useful for removing decimal numbers. This is done with parentheses:
+
+````
+number = 0.5
+value = int(number)
+print(value)
+
+>> returns:
+>> 0
+````
+````
+number = 10
+value = float(number)
+print(value)
+
+>> returns:
+>> 10.0
+````
+
+> `round` can also be used to remove the decimal numbers
+
+### Text applications
+
+Python can manipulate text (represented by the string type `str`). Strings can also be specified by adding `"` or `'`.
+```` 
+"This is a string"
+str(This is also a string)
+```` 
+
+Multiple strings can be merged by using `+`:
+
+```` 
+s1 = "Str"
+s2 = "ing"
+complete_word = s1 + s2
+print(complete_word)
+
+>> returns:
+>> String
+````
+Specific letters can also be selected:
+````
+word = "String"
+new_word = word[1] + word[3] + word[5]
+print(new_word)
+
+>> returns:
+>> tig
+````
 </details>
 
 <details>

@@ -59,24 +59,65 @@ The `out` output functions as a **Standard Output/Error** parameter option. It d
 <details>
 <summary>
 
-## Basic functions
+## Basic applications
 
 </summary>
 
 ### Mathematical operations
 
-Any type of mathematical operations can be carried in Python.
+Any type of arithmetic operation can be carried out in Python.
 
-<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Math1.png" width="500">
+#### Value application
 
-The values can be directly written as in the example above, or assigned to parameters:
+The values can be used **directly** in the operations (1), assigned to **parameters** (2), or assigned to the **inputs** of the component (3). 
 
-```
-a = 3
-b = 2
-c = a + b
-```
-or defined as input from outside of the component:
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Math2.png">
+
+Using parameters is useful because they can be called at any point, specified with a purpose outside the component, linked to geometry in the code, and used for other functions.
+ 
+The parameters can be any word (not only letters). Previous operations can be called when assigned to a parameter:
+
+````
+amount = 5
+unit_price = 10
+discount = 0.1
+
+subtotal = amount * unit_price
+total = subtotal * (1 - discount)
+print(total)
+
+__
+returns:
+0.9
+````
+
+****
+
+#### Operators
+
+Here are some common arithmetic operators:
+
+| Operator  | Name |
+| ------------- | ------------- |
+| + | addition |
+| - | subtraction |
+| * | multiplication |
+| / | division |
+| % | modulus |
+| ** | exponential |
+| // | floor division |
+
+****
+
+
+</details>
+
+<details>
+<summary>
+
+## Loops
+
+</summary>
 
 </details>
 

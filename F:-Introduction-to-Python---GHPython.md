@@ -131,6 +131,7 @@ print(value)
 
 > `round` can also be used to remove the decimal numbers
 
+***
 ### Text applications
 
 Python can manipulate text (represented by the string type `str`). Strings can also be specified by adding `"` or `'`.

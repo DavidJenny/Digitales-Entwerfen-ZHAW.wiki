@@ -9,8 +9,13 @@
 
 </summary>
 
-> The `Python` component can be found under the _Maths_ menu. The **Script Editor** window opens up when double-clicking the component.
+The **Python** component can be found under the _Maths_ menu. 
+
+The **Script Editor** window opens up when `double-clicking` the component. To run scripts you can press the `play button` or `F5`.
+
+
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Menu.png"> 
+
 </details>
 
 <details>
@@ -63,6 +68,15 @@ The `out` output functions as a **Standard Output/Error** parameter option. It d
 Any type of mathematical operations can be carried in Python.
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Math1.png" width="500">
+
+The values can be directly written as in the example above, or assigned to parameters:
+
+```
+a = 3
+b = 2
+c = a + b
+```
+or defined as input from outside of the component:
 
 </details>
 

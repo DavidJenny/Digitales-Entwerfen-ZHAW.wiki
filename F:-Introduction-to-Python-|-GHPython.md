@@ -62,7 +62,9 @@ The `out` output functions as a **Standard Output/Error** parameter option. It d
 ## Basic applications
 
 </summary>
+
 ### Commenting
+
 **Commenting** code allows adding additional information. This can be done by using `#` or `"""`:
 ````
 # This is a comment

@@ -1,6 +1,6 @@
 > Here you can find a summary on the use of Python in Grasshopper.
 >
-> Additional information on the [Interface](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/) and [RhinoCommon API](https://developer.rhino3d.com/api/rhinocommon/) can be found in these links.
+> Additional information on the [Interface](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/), [Python use of numbers, text and lists](https://docs.python.org/3/tutorial/introduction.html#) and [RhinoCommon API](https://developer.rhino3d.com/api/rhinocommon/) can be found in these links.
 >
 <details>
 <summary>
@@ -151,7 +151,7 @@ print(complete_word)
 >> returns:
 >> String
 ````
-Specific letters can also be selected:
+Specific letters can also be selected by using `[]`:
 ````
 # single letters
 word = "String"
@@ -183,7 +183,7 @@ new_word = word[:2]
 print(new_word)
 
 >> returns:
->> ring
+>> St
 ````
 </details>
 

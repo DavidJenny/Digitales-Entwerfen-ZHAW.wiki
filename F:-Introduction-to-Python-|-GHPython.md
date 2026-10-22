@@ -9,7 +9,7 @@
 
 </summary>
 
-The **Python** component can be found under the _Maths_ menu. 
+The **Python** component can be found under the _Maths_ menu.
 
 The **Script Editor** window opens up when `double-clicking` the component. To run scripts you can press the `play button` or `F5`.
 
@@ -62,6 +62,15 @@ The `out` output functions as a **Standard Output/Error** parameter option. It d
 ## Basic applications
 
 </summary>
+### Commenting
+**Commenting** code allows adding additional information. This can be done by using `#` or `"""`:
+````
+# This is a comment
+
+"""
+This is also a comment
+"""
+````
 
 ### Mathematical operations
 

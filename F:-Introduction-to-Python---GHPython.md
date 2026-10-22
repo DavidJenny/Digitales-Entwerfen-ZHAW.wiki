@@ -153,12 +153,37 @@ print(complete_word)
 ````
 Specific letters can also be selected:
 ````
+# single letters
 word = "String"
 new_word = word[1] + word[3] + word[5]
 print(new_word)
 
 >> returns:
 >> tig
+
+# sets of letters
+word = "String"
+new_word = word[1:4]
+print(new_word)
+
+>> returns:
+>> tri
+
+# letters after
+word = "String"
+new_word = word[2:]
+print(new_word)
+
+>> returns:
+>> ring
+
+# letters before
+word = "String"
+new_word = word[:2]
+print(new_word)
+
+>> returns:
+>> ring
 ````
 </details>
 

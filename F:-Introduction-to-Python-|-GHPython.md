@@ -1,6 +1,6 @@
 > Here you can find a summary on the use of Python in Grasshopper.
 >
-> Additional information on the [Interface](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/), [Python use of numbers, text and lists](https://docs.python.org/3/tutorial/introduction.html#) and [RhinoCommon API](https://developer.rhino3d.com/api/rhinocommon/) can be found in these links.
+> Additional information on the [interface](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/), [Python use of numbers, text and lists](https://docs.python.org/3/tutorial/introduction.html#) and [RhinoCommon API](https://developer.rhino3d.com/api/rhinocommon/) or a [general Python tutorial](https://www.w3schools.com/python) can be found in these links.
 >
 <details>
 <summary>
@@ -11,7 +11,7 @@
 
 The **Python** component can be found under the _Maths_ menu.
 
-The **Script Editor** window opens up when `double-clicking` the component. To run scripts you can press the `play button` or `F5`.
+The **Script Editor** window opens up when `double-clicking` the component. To run scripts, you can press the `play button` or `F5`.
 
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Menu.png"> 
@@ -80,13 +80,13 @@ Any type of arithmetic operation can be carried out in Python.
 
 #### Value application
 
-The values can be used **directly** in the operations (1), assigned to **parameters** (2), or assigned to the **inputs** of the component (3). 
+The values can be used **directly** in the operations (1), assigned to **variables** (2), or assigned to the **inputs** of the component (3). 
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Math2.png">
 
-Using parameters is useful because they can be called at any point, specified with a purpose outside the component, linked to geometry in the code, and used for other functions.
+Using variables is useful because they can be called at any point, specified with a purpose outside the component, linked to geometry in the code, and used for other functions.
  
-The parameters can be any word (not only letters). Previous operations can be called when assigned to a parameter:
+The variables can be any word (not only letters). Previous operations can be called when assigned to a variable:
 
 ````
 amount = 5
@@ -196,6 +196,63 @@ print(new_word)
 >> returns:
 >> St
 ````
+It is also possible to assign multiple variables in a line:
+´´´´
+x, y, z = "Orange", "Banana", "Cherry"
+print(y)
+>> returns:
+>> Orange
+
+fruits = ["apple", "banana", "cherry"]
+x, y, z = fruits
+print(y)
+>> returns:
+>> banana
+´´´´
+***
+### Use of Booleans
+
+**Booleans** are `true` or `false` values. They are useful to evaluate variables using **comparison operators**. For example:
+´´´´
+print(10 > 9)
+>> returns:
+>> True
+
+print(10 == 9)
+>> returns:
+>> False
+
+print(10 < 9)
+>> returns:
+>> False
+´´´´
+Some **comparison operators** are:
+
+| Operator  | Name |
+| ------------- | ------------- |
+| == | equal|
+| != | different |
+| > | greater than|
+| < | smaller than |
+| >= | greater than or equal to |
+| <= | less than or equal to |
+
+
+It can be used to launch actions using **ternary operators** with `if`, `elif`, or `else`:
+´´´´
+a = 10
+b = 9
+
+if a > b:
+   print("larger")
+elif a == b:
+   print("equal")
+else:
+   print("smaller")
+
+>> returns:
+>> larger
+´´´´
 </details>
 
 <details>

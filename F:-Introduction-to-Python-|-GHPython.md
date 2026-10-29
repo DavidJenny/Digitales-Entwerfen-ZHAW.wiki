@@ -103,7 +103,7 @@ print(total)
 
 ****
 
-#### Operators
+#### Arithmetic operators
 
 Here are some common arithmetic operators:
 
@@ -131,6 +131,7 @@ print(value)
 >> returns:
 >> 0
 ````
+
 ````
 number = 10
 value = float(number)
@@ -196,8 +197,10 @@ print(new_word)
 >> returns:
 >> St
 ````
+
 It is also possible to assign multiple variables in a line:
-´´´´
+
+````
 x, y, z = "Orange", "Banana", "Cherry"
 print(y)
 >> returns:
@@ -208,12 +211,17 @@ x, y, z = fruits
 print(y)
 >> returns:
 >> banana
-´´´´
+````
+
 ***
+
 ### Use of Booleans
 
+#### Comparison operators
+
 **Booleans** are `true` or `false` values. They are useful to evaluate variables using **comparison operators**. For example:
-´´´´
+
+````
 print(10 > 9)
 >> returns:
 >> True
@@ -225,8 +233,9 @@ print(10 == 9)
 print(10 < 9)
 >> returns:
 >> False
-´´´´
-Some **comparison operators** are:
+````
+
+Some comparison operators are:
 
 | Operator  | Name |
 | ------------- | ------------- |
@@ -237,9 +246,10 @@ Some **comparison operators** are:
 | >= | greater than or equal to |
 | <= | less than or equal to |
 
-
+#### Ternary operators
 It can be used to launch actions using **ternary operators** with `if`, `elif`, or `else`:
-´´´´
+
+````
 a = 10
 b = 9
 
@@ -252,7 +262,31 @@ else:
 
 >> returns:
 >> larger
-´´´´
+````
+#### Logical operators
+
+Logical operators can be used to combine conditional statements or variables:
+
+````
+x = 5
+
+print(x > 0 and x < 10)
+>> returns:
+>> True
+
+print(x > 0 not False)
+>> returns:
+>> True
+````
+
+Some **logical operators** are:
+
+| Operator  | Name |
+| ------------- | ------------- |
+| and | checks inclusion of both statements |
+| or | inclusion of either statement |
+| not | exclusion of statement |
+
 </details>
 
 <details>
@@ -264,4 +298,4 @@ else:
 
 </details>
 
-Some of the images and information included in this section come from the [Rhino Developer Documentation](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/) website.
+Some of the images and information included in this section come from the [Rhino Developer Documentation](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/) website or from the sites mentioned at the beginning of the page.

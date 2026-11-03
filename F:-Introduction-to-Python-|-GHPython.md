@@ -840,7 +840,7 @@ The interface provides hints after typing `.`:
 RhinoCommon works similarly to the Grasshopper components. It contains multiple **classes** (function categories) and under them **functions**.
 
 For example, this is how a point gets generated:
-<image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/python_RhinoCommon_circle.png>
+<image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/Python_RhinoCommon_circle.png>
 
 In this case:
 1. `rg.Point3d()` creates a point, inside `x`, `y` and `z` get indicated.

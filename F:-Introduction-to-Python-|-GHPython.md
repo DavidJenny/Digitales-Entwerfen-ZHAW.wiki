@@ -609,6 +609,8 @@ a_list.reverse()
 
 ## Loops
 
+</summary>
+
 A `for` loop is used to iterate over sequences (such as _lists_, _tuple_, _dictionaries_, or _strings_). The general syntax is:
 
 ````
@@ -643,8 +645,10 @@ for x in a_list:
 >> four
 >> two
 ````
+***
 
-</summary>
+### From a range
+
 </details>
 
 

@@ -172,7 +172,8 @@ print(new_word)
 
 >> returns:
 >> tig
-
+````
+````
 # sets of letters
 word = "String"
 new_word = word[1:4]
@@ -180,7 +181,8 @@ print(new_word)
 
 >> returns:
 >> tri
-
+````
+````
 # letters after
 word = "String"
 new_word = word[2:]
@@ -188,7 +190,8 @@ print(new_word)
 
 >> returns:
 >> ring
-
+````
+````
 # letters before
 word = "String"
 new_word = word[:2]
@@ -205,7 +208,8 @@ x, y, z = "Orange", "Banana", "Cherry"
 print(y)
 >> returns:
 >> Orange
-
+````
+````
 fruits = ["apple", "banana", "cherry"]
 x, y, z = fruits
 print(y)
@@ -215,27 +219,20 @@ print(y)
 
 ***
 
-### Use of Booleans
+### Booleans & Operators
+
+**Booleans** are `true` or `false` values. They are useful, for example, when using **operators**.
+
+**Booleans** can also be represented with `0` and `1`:
+
+| Boolean | Value |
+| ------------- | ------------- |
+| 0 | False |
+| 1 | True |
 
 #### Comparison operators
 
-**Booleans** are `true` or `false` values. They are useful to evaluate variables using **comparison operators**. For example:
-
-````
-print(10 > 9)
->> returns:
->> True
-
-print(10 == 9)
->> returns:
->> False
-
-print(10 < 9)
->> returns:
->> False
-````
-
-Some comparison operators are:
+Comparison operators allow comparing two values and include:
 
 | Operator  | Name |
 | ------------- | ------------- |
@@ -246,8 +243,26 @@ Some comparison operators are:
 | >= | greater than or equal to |
 | <= | less than or equal to |
 
+Examples:
+````
+print(10 > 9)
+>> returns:
+>> True
+````
+````
+print(10 == 9)
+>> returns:
+>> False
+````
+````
+print(10 < 9)
+>> returns:
+>> False
+````
+
 #### Ternary operators
-It can be used to launch actions using **ternary operators** with `if`, `elif`, or `else`:
+
+These operators can be used to launch actions using **ternary operators** with `if`, `elif`, or `else`. These are some examples:
 
 ````
 a = 10
@@ -263,9 +278,18 @@ else:
 >> returns:
 >> larger
 ````
+
 #### Logical operators
 
 Logical operators can be used to combine conditional statements or variables:
+
+| Operator  | Name |
+| ------------- | ------------- |
+| and | _True_ if both statements are equal |
+| or | _True_ if either statement is equal |
+| not | _True_ if the statement is not equal |
+
+Examples:
 
 ````
 x = 5
@@ -279,13 +303,183 @@ print(x > 0 not False)
 >> True
 ````
 
-Some **logical operators** are:
+#### Identity operators
+
+Identity operators are used to compare objects and check equality:
 
 | Operator  | Name |
 | ------------- | ------------- |
-| and | checks inclusion of both statements |
-| or | inclusion of either statement |
-| not | exclusion of statement |
+| is | _True_ if both variables are the same |
+| is not | _True_ of both values are not the same |
+
+````
+x = ["one", "two"]
+y = ["one", "two"]
+z = "one"
+
+print(x is y)
+>> returns:
+>> True
+
+print(x is z)
+>> returns:
+>> False
+````
+
+#### Membership operators
+
+These operators can be used to check inclusion in a list:
+
+| Operator  | Name |
+| ------------- | ------------- |
+| in | _True_ if the value is in the list |
+| not in | _True_ if the value is not in the list |
+
+Examples:
+````
+x = ["one", "two", "three"]
+
+print("one" in x)
+>> returns:
+>> True
+````
+***
+</details>
+
+<details>
+<summary>
+
+## Lists
+
+</summary>
+
+Lists are used to store multiple items in a single variable. Other possibilities for data collection are: `Tuple`, `Set` and `Dictionary`, they all have different qualities and uses.
+
+Lists get created using `[]`:
+````
+a_list = ["one", "two", "three"]
+````
+Or by using `list()`:
+````
+a_list = list(("one", "two", "three"))
+````
+
+### Index
+
+Specific values can be extracted by calling their **index** values:
+```` 
+a_list = ["one", "two", "three"]
+print(a_list[2])
+
+>> returns:
+>> 'three'
+````
+> **Indexes** start from 0.
+
+It is possible to retrieve the index from the opposite direction using `-` (**negative indexing**):
+````
+a_list = ["one", "two", "three"]
+print(a_list[-2])
+
+>> returns:
+>> 'two'
+````
+
+A **range of indexes** can also be selected by using `:`:
+````
+a_list = ["one", "two", "three", "four"]
+print(a_list[1:3])
+
+>> returns:
+>> ['two', 'three']
+````
+
+When **removing the first value**, the list will start from the first item:
+````
+a_list = ["one", "two", "three", "four"]
+print(a_list[:2])
+
+>> returns:
+>> ['one', 'two']
+````
+
+The same can be done in the opposite direction:
+````
+a_list = ["one", "two", "three", "four"]
+print(a_list[2:])
+
+>> returns:
+>> ['three', 'four']
+````
+
+### Length
+It is possible to extract the length of a list by using `len()`:
+````
+a_list = ["one", "two", "three"]
+print(len(a_list))
+
+>> returns:
+>> 3
+````
+
+### Data types
+
+**Multiple data types** can be mixed in a list:
+```` 
+a_list = ["one", 1, True, "two"]
+````
+`type()` can be used to retrieve the data type of the element:
+````
+a_list = ["one", 1, True, "two"]
+print(a_list)
+
+>> returns:
+>> <class 'list'>
+````
+````
+a_list = ["one", 1, True, "two"]
+print(type(a_list[1]))
+
+>> returns:
+>> <class 'int'>
+````
+### Operators
+
+Operators can also be used to test inclusion in a list:
+````
+a_list = ["one", 1, True, "two"]
+
+if "one" in a_list:
+   print("Yes, the value is in the list")
+
+>> returns:
+>> 'Yes, the value is in the list'
+````
+
+### Modification
+
+#### Replace
+Values can be replaced by indicating their index value:
+````
+a_list = ["one", "two", "three", "four"]
+a_list[1] = 2
+print(a_list)
+
+>> returns:
+>> ['one', 2, 'three', 'four']
+````
+
+#### Insert
+Values can be inserted in the list by using `.insert()`
+````
+a_list = ["one", "two", "three", "four"]
+a_list.insert(1, 2)
+print(a_list)
+
+>> returns:
+>> ['one', 2, 'two', 'three', 'four']
+````
+
 
 </details>
 
@@ -295,7 +489,7 @@ Some **logical operators** are:
 ## Loops
 
 </summary>
-
 </details>
+
 
 Some of the images and information included in this section come from the [Rhino Developer Documentation](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/) website or from the sites mentioned at the beginning of the page.

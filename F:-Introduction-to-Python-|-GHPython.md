@@ -1,7 +1,13 @@
 > Here you can find a summary on the use of Python in Grasshopper.
 >
-> Additional information on the [interface](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/), [Python use of numbers, text and lists](https://docs.python.org/3/tutorial/introduction.html#) and [RhinoCommon API](https://developer.rhino3d.com/api/rhinocommon/) or a [general Python tutorial](https://www.w3schools.com/python) can be found in these links.
->
+> Additional information on the interface, application of Python in Grasshopper and general Python applications can be found in these links:
+> * [Python-Grasshopper Interface (from: Rhino3d)](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/), 
+> * [Python use of numbers, text and lists (from: Python Docs)](https://docs.python.org/3/tutorial/introduction.html#),
+> * [RhinoCommon API (from: Rhino Developer)](https://developer.rhino3d.com/api/rhinocommon/)
+> * [General Python tutorial (by W3 schools)](https://www.w3schools.com/python)
+> 
+> Which have also been used as references for the content.
+
 <details>
 <summary>
 
@@ -25,13 +31,13 @@ The **Script Editor** window opens up when `double-clicking` the component. To r
 
 </summary>
 
-The `Inputs` can be **added** by zooming in on the component and clicking on the addition signs, and **renamed** by double-clicking and writing the name in the available text section.
+The `Inputs` can be **added** by zooming in on the component and clicking the addition signs, and **renamed** by double-clicking and entering the name in the available text field.
 
 ***
 
 ### Input modification
 
-Different **Type Hints** and **Access** options are available. This will modify how the input will be processed by the component.
+Different **Type Hints** and **Access** options are available. This will modify how the component processes the input.
 
 **Type Hints** are used to select types of elements. This includes _booleans_, _Point3D_, _Plane_, _string_, and other element types available in Grasshopper.
 
@@ -73,20 +79,25 @@ The `out` output functions as a **Standard Output/Error** parameter option. It d
 This is also a comment
 """
 ````
+***
 
-### Mathematical operations
+### Value application
 
-Any type of arithmetic operation can be carried out in Python.
+The variables can be any word (not only letters).
 
-#### Value application
-
-The values can be used **directly** in the operations (1), assigned to **variables** (2), or assigned to the **inputs** of the component (3). 
+When used in Grasshopper, values can be used **directly** in the line (1), assigned to **variables** (2), or assigned to the **inputs** of the component (3). 
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Math2.png">
 
 Using variables is useful because they can be called at any point, specified with a purpose outside the component, linked to geometry in the code, and used for other functions.
- 
-The variables can be any word (not only letters). Previous operations can be called when assigned to a variable:
+
+
+
+***
+
+### Mathematical operations
+
+Any type of arithmetic operation can be carried out in Python. The operations can be done within the variable or called separately:
 
 ````
 amount = 5
@@ -152,7 +163,7 @@ Python can manipulate text (represented by the string type `str`). Strings can a
 str(This is also a string)
 ```` 
 
-Multiple strings can be merged by using `+`:
+Multiple strings can be **merged** by using `+`:
 
 ```` 
 s1 = "Str"
@@ -163,7 +174,7 @@ print(complete_word)
 >> returns:
 >> String
 ````
-Specific letters can also be selected by using `[]`:
+Specific letters can also be **selected** by using `[]`:
 ````
 # single letters
 word = "String"
@@ -201,7 +212,7 @@ print(new_word)
 >> St
 ````
 
-It is also possible to assign multiple variables in a line:
+It is also possible to **assign** multiple variables in a line:
 
 ````
 x, y, z = "Orange", "Banana", "Cherry"
@@ -363,8 +374,9 @@ Or by using `list()`:
 ````
 a_list = list(("one", "two", "three"))
 ````
+***
 
-### Index
+### Index actions
 
 Specific values can be extracted by calling their **index** values:
 ```` 
@@ -394,7 +406,7 @@ print(a_list[1:3])
 >> ['two', 'three']
 ````
 
-When **removing the first value**, the list will start from the first item:
+When removing the first value, the list will **start from the first item**:
 ````
 a_list = ["one", "two", "three", "four"]
 print(a_list[:2])
@@ -403,7 +415,7 @@ print(a_list[:2])
 >> ['one', 'two']
 ````
 
-The same can be done in the opposite direction:
+The same can be done in the **opposite direction**:
 ````
 a_list = ["one", "two", "three", "four"]
 print(a_list[2:])
@@ -411,8 +423,10 @@ print(a_list[2:])
 >> returns:
 >> ['three', 'four']
 ````
+***
 
-### Length
+### Get information
+#### Length
 It is possible to extract the length of a list by using `len()`:
 ````
 a_list = ["one", "two", "three"]
@@ -422,8 +436,7 @@ print(len(a_list))
 >> 3
 ````
 
-### Data types
-
+#### Data types
 **Multiple data types** can be mixed in a list:
 ```` 
 a_list = ["one", 1, True, "two"]
@@ -436,6 +449,7 @@ print(a_list)
 >> returns:
 >> <class 'list'>
 ````
+
 ````
 a_list = ["one", 1, True, "two"]
 print(type(a_list[1]))
@@ -443,6 +457,8 @@ print(type(a_list[1]))
 >> returns:
 >> <class 'int'>
 ````
+***
+
 ### Operators
 
 Operators can also be used to test inclusion in a list:
@@ -455,9 +471,8 @@ if "one" in a_list:
 >> returns:
 >> 'Yes, the value is in the list'
 ````
-
+***
 ### Modification
-
 #### Replace
 Values can be replaced by indicating their index value:
 ````
@@ -480,6 +495,105 @@ print(a_list)
 >> ['one', 2, 'two', 'three', 'four']
 ````
 
+#### Append
+`.append()` can be used to append values at the end of the list:
+````
+a_list = ["one", "two", "three", "four"]
+a_list.append(0)
+print(a_list)
+
+>> returns:
+>> ['one', 'two', 'three', 'four', 0]
+````
+
+#### Remove
+Values can be removed **by name** by using `.remove()`:
+````
+a_list = ["one", "two", "three", "four"]
+a_list.remove("two")
+print(a_list)
+
+>> returns:
+>> ['one', 'three', 'four']
+````
+or by **index** `.pop()`:
+````
+a_list = ["one", "two", "three", "four"]
+a_list.pop(1)
+print(a_list)
+
+>> returns:
+>> ['one', 'three', 'four']
+````
+`.clear()` removes all values from the list:
+````
+a_list = ["one", "two", "three", "four"]
+a_list.clear()
+print(a_list)
+
+>> returns:
+>> []
+````
+
+`del` deletes the complete list:
+````
+a_list = ["one", "two", "three", "four"]
+del a_list
+````
+***
+### Sort
+`.sort()` can be used to sort the list alphanumerically:
+````
+a_list = ["one", "three", "four", "two"]
+a_list.sort()
+print(a_list)
+
+>> returns:
+>> ['four', 'one', 'three', 'two']
+````
+or numerically:
+````
+a_list = [0, 2, 3, 1]
+a_list.sort()
+print(a_list)
+
+>> returns:
+>> [0, 1, 2, 3]
+````
+
+The list can also be reversed by using `reverse = True` as part of `.sort()`:
+````
+a_list = [0, 2, 3, 1]
+a_list.sort(reverse = True)
+print(a_list)
+
+>> returns:
+>> [3, 2, 1, 0]
+````
+`.reverse()` can be used independently to **reverse** a list:
+````
+a_list = [0, 1, 2, 3]
+a_list.reverse()
+
+>> returns:
+>> [3, 2, 1, 0]
+````
+***
+### Summary of list methods
+
+| Method | Description |
+| -- | -- |
+| append() | Adds an element at the end of the list | 
+| clear() | Removes all the elements from the list | 
+| copy() | Returns a copy of the list | 
+| count() | Returns the number of elements with the specified value | 
+| extend() | Add the elements of a list (or any iterable), to the end of the current list | 
+| index() | Returns the index of the first element with the specified value | 
+| insert() | Adds an element at the specified position | 
+| pop() | Removes the element at the specified position | 
+| remove() | Removes the item with the specified value | 
+| reverse() | Reverses the order of the list | 
+| sort() | Sorts the list | 
 
 </details>
 

@@ -752,7 +752,7 @@ for index, value in enumerate(["one", "two", "three"]):
 
 Functions are used to **bundle** a set of instructions. This is useful for carrying out specific tasks repeatedly.
 
-This is an example of a syntax for the creation and use of a function:
+This is an example of a syntax for the **creation** and **use** of a function:
 ````
 def greet_user(name):
     message = f"Hello, {name}! Welcome back."
@@ -771,15 +771,33 @@ This syntax explained:
 1. `def` opens up the function. 
 2. It is followed by the name that will be assigned to the specific function (_greet_user()_ in this case). 
 3. Inside of `()` the required `inputs` are specified (_name_ in this case).
-4. The declaration is assigned after `:`.
 ````
 def greet_user(name):
 `````
 
-4. The action is specified after
+4. The action is specified after `:`.
 ````
     message = f"Hello, {name}! Welcome back."
 ````
+5. `return` is used to specify the output of the function.
+````
+    return message
+````
+6. The function is called by writing its _name_ and `()`. The inputs required go inside the `()`.
+````
+greeting = greet_user("Alice")
+````
+</details>
+
+<details>
+<summary>
+
+## RhinoCommon
+
+</summary>
+
+`RhinoCommon`
+
 </details>
 
 Some of the images and information included in this section come from the [Rhino Developer Documentation](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/) website or from the sites mentioned at the beginning of the page.

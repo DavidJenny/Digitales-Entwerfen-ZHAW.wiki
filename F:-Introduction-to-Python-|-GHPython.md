@@ -27,7 +27,7 @@ The **Script Editor** window opens up when `double-clicking` the component. To r
 <details>
 <summary>
 
-## <img src="https://developer.rhino3d.com/guides/scripting/scripting-gh-python/python3-component-params-zui.png" width="200"> Inputs & Outputs
+## <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/python_input_button.png" width="100"> Inputs & Outputs
 
 </summary>
 
@@ -91,14 +91,20 @@ When used in Grasshopper, values can be used **directly** in the line (1), assig
 
 Using variables is useful because they can be called at any point, specified with a purpose outside the component, linked to geometry in the code, and used for other functions.
 
-
-
 ***
 
 ### Mathematical operations
 
-Any type of arithmetic operation can be carried out in Python. The operations can be done within the variable or called separately:
+Any type of arithmetic operation can be carried out in Python. The operations can also be combined and/or called from variables:
+````
+subtotal = 5 * 10
+applied_discount = (1 - 0.1)
+total = subtotal * applied_discount
 
+print(total)
+>> return:
+>> 0.9
+````
 ````
 amount = 5
 unit_price = 10
@@ -111,7 +117,6 @@ print(total)
 >> returns:
 >> 0.9
 ````
-
 ****
 
 #### Arithmetic operators
@@ -132,7 +137,7 @@ Here are some common arithmetic operators:
 
 #### Number types
 
-As in Grasshopper, the values can be specified as **integers** (`int`) or **floats** (`float`). Some functions require one or the other type; integers are also useful for removing decimal numbers. This is done with parentheses:
+As in Grasshopper, the values can be specified as **integers** (`int`) or **floats** (`float`). Some functions require one or the other type; integers are also useful for removing decimal numbers. This can be specified with parentheses:
 
 ````
 number = 0.5
@@ -152,7 +157,7 @@ print(value)
 >> 10.0
 ````
 
-> `round` can also be used to remove the decimal numbers
+> `round()` can also be used to remove the decimal numbers
 
 ***
 ### Text applications
@@ -364,7 +369,9 @@ print("one" in x)
 
 </summary>
 
-Lists are used to store multiple items in a single variable. Other possibilities for data collection are: `Tuple`, `Set` and `Dictionary`, they all have different qualities and uses.
+Lists are used to store multiple items in a single variable. 
+
+> Other possibilities for data collection are: `Tuple`, `Set` and `Dictionary`, they all have different qualities and uses.
 
 Lists get created using `[]`:
 ````
@@ -601,6 +608,41 @@ a_list.reverse()
 <summary>
 
 ## Loops
+
+A `for` loop is used to iterate over sequences (such as _lists_, _tuple_, _dictionaries_, or _strings_). The general syntax is:
+
+````
+for item in sequence:
+  # action to perform
+````
+***
+### From item length
+
+It can be used based on the **length of the item**, for example based on the length of a _string_:
+````
+for x in "Hello":
+  print(x)
+
+>> returns:
+>> H
+>> e
+>> l
+>> l
+>> o
+````
+or of a _list_:
+
+````
+a_list = ["one", "three", "four", "two"]
+for x in a_list:
+  print(x)
+
+>> returns:
+>> one
+>> three
+>> four
+>> two
+````
 
 </summary>
 </details>

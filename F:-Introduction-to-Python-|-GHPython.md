@@ -4,7 +4,8 @@
 > * [Python-Grasshopper Interface (from: Rhino3d)](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/), 
 > * [Python use of numbers, text and lists (from: Python Docs)](https://docs.python.org/3/tutorial/introduction.html#),
 > * [RhinoCommon API (from: Rhino Developer)](https://developer.rhino3d.com/api/rhinocommon/)
-> * [General Python tutorial (by W3 schools)](https://www.w3schools.com/python)
+> * [General Python tutorial (by: W3 schools)](https://www.w3schools.com/python)
+> * [RhinoCommon API reference (from: Rhino3d Developer)](https://developer.rhino3d.com/api/rhinocommon/assembly/rhinocommon/)
 > 
 > Which have also been used as references for the content.
 
@@ -102,7 +103,7 @@ applied_discount = (1 - 0.1)
 total = subtotal * applied_discount
 
 print(total)
->> return:
+>> returns:
 >> 0.9
 ````
 ````
@@ -611,6 +612,7 @@ a_list.reverse()
 
 </summary>
 
+### "For" loops
 A `for` loop is used to iterate over sequences (such as _lists_, _tuple_, _dictionaries_, or _strings_). The general syntax is:
 
 ````
@@ -618,7 +620,8 @@ for item in sequence:
   # action to perform
 ````
 ***
-### From item length
+
+#### Based on length of item
 
 It can be used based on the **length of the item**, for example based on the length of a _string_:
 ````
@@ -647,9 +650,136 @@ for x in a_list:
 ````
 ***
 
-### From a range
+#### Based on range
+
+The loop can also be based on a **specified range**. This will return a number based on the range selected:
+````
+a_list = ["one", "three", "four", "two"]
+for i in range(len(a_list)):
+  print(i)
+
+>> returns:
+>> 0
+>> 1
+>> 2
+>> 3
+````
+The number can be used to select a specific item:
+````
+a_list = ["one", "three", "four", "two"]
+for i in range(len(a_list)):
+  print(a_list[i])
+
+>> returns:
+>> one
+>> three
+>> four
+>> two
+````
+***
+### Loop control
+`break` can be used to stop a loop whenever a condition is satisfied. For example, this loop will stop when i reaches 5:
+````
+for i in range(10):
+    if i == 5:
+        break
+````
+`continue` allows to skip a specific value based on a condition:
+````
+for i in range(5):
+    if i == 2:
+        continue
+    print(i)
+
+>> returns:
+>> 0
+>> 1
+>> 3
+>> 4
+````
+
+***
+### "While" loops
+
+`while` loops run until a specific conditional is satisfied, for example:
+
+````
+a_list = ["one", "three", "four", "two"]
+i = 0
+while i < len(a_list):
+  print(a_list[i])
+  i = i + 1 # This line will increase i by 1 with every iteration
+
+>> returns:
+>> one
+>> three
+>> four
+>> two
+````
+
+***
+### "Enumerate" Loops
+Loops using `enumerate` allow getting both an index and its value on the list. This is an example with **value**:
+````
+for index, value in enumerate(["one", "two", "three"]):
+  print(value)
+
+>> returns:
+>> one
+>> two
+>> three
+````
+This is an example with **index**:
+````
+for index, value in enumerate(["one", "two", "three"]):
+  print(index)
+
+>> returns:
+>> 0
+>> 1
+>> 2
+````
+***
 
 </details>
 
+<details>
+<summary>
+
+## Functions
+
+</summary>
+
+Functions are used to **bundle** a set of instructions. This is useful for carrying out specific tasks repeatedly.
+
+This is an example of a syntax for the creation and use of a function:
+````
+def greet_user(name):
+    message = f"Hello, {name}! Welcome back."
+    return message
+
+greeting = greet_user("Alice")
+print(greeting)
+
+>> returns:
+>> Hello, Alice! Welcome back.
+````
+
+This syntax explained:
+
+
+1. `def` opens up the function. 
+2. It is followed by the name that will be assigned to the specific function (_greet_user()_ in this case). 
+3. Inside of `()` the required `inputs` are specified (_name_ in this case).
+4. The declaration is assigned after `:`.
+````
+def greet_user(name):
+`````
+
+4. The action is specified after
+````
+    message = f"Hello, {name}! Welcome back."
+````
+</details>
 
 Some of the images and information included in this section come from the [Rhino Developer Documentation](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/) website or from the sites mentioned at the beginning of the page.

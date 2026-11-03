@@ -792,11 +792,63 @@ greeting = greet_user("Alice")
 <details>
 <summary>
 
-## RhinoCommon
+## RhinoCommon & Other Modules
 
 </summary>
 
-`RhinoCommon`
+### Modules
+A Python module is a **collection of tools** for specific actions. Some of the libraries available in Python are:
+
+| Library | Description |
+| -- | -- |
+| [math](https://docs.python.org/3/library/math.html) | Provides mathematical operations |
+| ghpythonlib.components | Contains the tools of the Grasshopper components |
+| [Rhino.Geometry](https://developer.rhino3d.com/api/rhinocommon/assembly/rhinocommon/) | or "RhinoCommon" provides tools related to Rhino API |
+| [rhinoscryptsyntax](https://developer.rhino3d.com/api/RhinoScriptSyntax/) | provides a simpler set of Python functions that make common Rhino operations easier to perform |
+
+`RhinoCommon` is the programming interface (API) that allows you to access and control Rhino's functionality through code.
+
+***
+#### Loading
+
+Libraries can be **loaded** using `import`:
+````
+import math
+````
+or assign another name using `as`:
+````
+import Rhino.Geometry as rg
+````
+
+This makes them available in the code. 
+***
+
+#### Calling tools
+
+After they are loaded, they can be **called** by writing their name:
+````
+import math
+
+math.sqrt(2)
+````
+The interface provides hints after typing `.`:
+
+<image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/Python_Libraries_Hints.png width="600">
+
+### RhinoCommon
+
+RhinoCommon works similarly to the Grasshopper components. It contains multiple **classes** (function categories) and under them **functions**.
+
+For example, this is how a point gets generated:
+<image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/python_RhinoCommon_circle.png>
+
+In this case:
+1. `rg.Point3d()` creates a point, inside `x`, `y` and `z` get indicated.
+2. `rg.Circle()` creates a circle, inside `the point created is used as an input, together with the radius wanted.
+3. The component in Grasshopper should contain the output's name for it to output the geometry.
+
+The classes and functions in RhinoCommon also provide hints for the `inputs` required after creating the `(`:
+<image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/python_RhinoCommon_hints.png width="600">
 
 </details>
 

@@ -141,7 +141,7 @@ It can be imported as:
 import Rhino.Geometry
 ````
 
-#### Geometric types
+#### Geometric types & Structure
 
 The **geometric types** include all elements present in Rhino, such as: Arc, Box, Brep, Circle, Point3d. 
 
@@ -151,6 +151,7 @@ Specific variables (additional information) or functions are related to each ele
 
 ***
 
+#### Application Example
 For example, this would be an option to generate a circle:
 <image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/Python_RhinoCommon_circle.png>
 
@@ -163,8 +164,5 @@ The classes and functions in RhinoCommon also provide hints for the `inputs` req
 <image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/python_RhinoCommon_hints.png width="600">
 
 ***
-
-#### Structure
-
 </details>
 

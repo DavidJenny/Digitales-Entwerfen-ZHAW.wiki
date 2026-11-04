@@ -803,7 +803,7 @@ A Python module is a **collection of tools** for specific actions. Some of the l
 | -- | -- |
 | [math](https://docs.python.org/3/library/math.html) | Provides mathematical operations |
 | ghpythonlib.components | Contains the tools of the Grasshopper components |
-| [Rhino.Geometry](https://developer.rhino3d.com/api/rhinocommon/assembly/rhinocommon/) | or "RhinoCommon" provides tools related to Rhino API |
+| [Rhino.Geometry](https://developer.rhino3d.com/api/rhinocommon/namespace/rhino.geometry/) | part of "RhinoCommon" tools, provides geometry types related to Rhino's API |
 | [rhinoscryptsyntax](https://developer.rhino3d.com/api/RhinoScriptSyntax/) | provides a simpler set of Python functions that make common Rhino operations easier to perform |
 
 `RhinoCommon` is the programming interface (API) that allows you to access and control Rhino's functionality through code.
@@ -846,7 +846,7 @@ For example, this is how a point gets generated:
 
 In this case:
 1. `rg.Point3d()` creates a point, inside `x`, `y` and `z` get indicated.
-2. `rg.Circle()` creates a circle. The point created previously is used as an input, together with the radius wanted.
+2. `rg.Circle()` creates a circle. The previously created point is used as input, along with the desired radius.
 3. The component in Grasshopper should contain the output's name for it to output the geometry.
 
 The classes and functions in RhinoCommon also provide hints for the `inputs` required after creating the `(`:
@@ -860,4 +860,4 @@ The classes and functions in RhinoCommon also provide hints for the `inputs` req
 
 </details>
 
-Some of the images and information included in this section come from the [Rhino Developer Documentation](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/) website or from the sites mentioned at the beginning of the page.
+Some of the images and information in this section come from the [Rhino Developer Documentation](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/) or from the sites listed at the beginning of the page.

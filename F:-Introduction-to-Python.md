@@ -6,7 +6,10 @@
 > 
 > Which have also been used as references for the content.
 
-## Basic applications
+<details>
+<summary>
+
+## Syntax & Basic applications
 
 </summary>
 
@@ -24,59 +27,34 @@ This is also a comment
 
 ### Value application
 
-The variables can be any word (not only letters).
+The variables can be any word (not only letters). Their name is defined before `=`. In this case "a" is the variable:
+````
+a = 3
+````
+Values can be used **directly** in the line:
+````
+c = 3 + 4
+````
+or assigned using **variables**:
+````
+a = 3
+b = 4
 
-When used in Grasshopper, values can be used **directly** in the line (1), assigned to **variables** (2), or assigned to the **inputs** of the component (3). 
-
-<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Math2.png">
-
+c = a + b
+````
 Using variables is useful because they can be called at any point, specified with a purpose outside the component, linked to geometry in the code, and used for other functions.
 
 ***
+</details>
 
-### Mathematical operations
+<details>
+<summary>
 
-Any type of arithmetic operation can be carried out in Python. The operations can also be combined and/or called from variables:
-````
-subtotal = 5 * 10
-applied_discount = (1 - 0.1)
-total = subtotal * applied_discount
+## Numbers & Math
 
-print(total)
->> returns:
->> 0.9
-````
-````
-amount = 5
-unit_price = 10
-discount = 0.1
+</summary>
 
-subtotal = amount * unit_price
-total = subtotal * (1 - discount)
-print(total)
-
->> returns:
->> 0.9
-````
-****
-
-#### Arithmetic operators
-
-Here are some common arithmetic operators:
-
-| Operator  | Name |
-| ------------- | ------------- |
-| + | addition |
-| - | subtraction |
-| * | multiplication |
-| / | division |
-| % | modulus |
-| ** | exponential |
-| // | floor division |
-
-****
-
-#### Number types
+### Number types
 
 As in Grasshopper, the values can be specified as **integers** (`int`) or **floats** (`float`). Some functions require one or the other type; integers are also useful for removing decimal numbers. This can be specified with parentheses:
 
@@ -97,11 +75,60 @@ print(value)
 >> returns:
 >> 10.0
 ````
-
 > `round()` can also be used to remove the decimal numbers
 
 ***
-### Text applications
+
+### Mathematical operations
+Any type of arithmetic operation can be carried out in Python. The operations can also be combined and/or called from variables:
+
+````
+subtotal = 5 * 10
+applied_discount = (1 - 0.1)
+total = subtotal * applied_discount
+
+print(total)
+>> returns:
+>> 0.9
+````
+
+````
+amount = 5
+unit_price = 10
+discount = 0.1
+
+subtotal = amount * unit_price
+total = subtotal * (1 - discount)
+print(total)
+
+>> returns:
+>> 0.9
+````
+****
+
+### Arithmetic operators
+
+Here are some common arithmetic operators:
+
+| Operator  | Name |
+| ------------- | ------------- |
+| + | addition |
+| - | subtraction |
+| * | multiplication |
+| / | division |
+| % | modulus |
+| ** | exponential |
+| // | floor division |
+
+****
+</details>
+
+<details>
+<summary>
+
+## Text applications
+
+</summary>
 
 Python can manipulate text (represented by the string type `str`). Strings can also be specified by adding `"` or `'`.
 ```` 
@@ -175,8 +202,14 @@ print(y)
 ````
 
 ***
+</details>
 
-### Booleans & Operators
+<details>
+<summary>
+
+## Booleans & Operators
+
+</summary>
 
 **Booleans** are `true` or `false` values. They are useful, for example, when using **operators**.
 
@@ -187,7 +220,8 @@ print(y)
 | 0 | False |
 | 1 | True |
 
-#### Comparison operators
+***
+### Comparison operators
 
 Comparison operators allow comparing two values and include:
 
@@ -216,8 +250,8 @@ print(10 < 9)
 >> returns:
 >> False
 ````
-
-#### Ternary operators
+***
+### Ternary operators
 
 These operators can be used to launch actions using **ternary operators** with `if`, `elif`, or `else`. These are some examples:
 
@@ -235,8 +269,8 @@ else:
 >> returns:
 >> larger
 ````
-
-#### Logical operators
+***
+### Logical operators
 
 Logical operators can be used to combine conditional statements or variables:
 
@@ -259,8 +293,8 @@ print(x > 0 not False)
 >> returns:
 >> True
 ````
-
-#### Identity operators
+***
+### Identity operators
 
 Identity operators are used to compare objects and check equality:
 
@@ -282,8 +316,8 @@ print(x is z)
 >> returns:
 >> False
 ````
-
-#### Membership operators
+***
+### Membership operators
 
 These operators can be used to check inclusion in a list:
 
@@ -727,77 +761,6 @@ def greet_user(name):
 ````
 greeting = greet_user("Alice")
 ````
-</details>
-
-<details>
-<summary>
-
-## RhinoCommon & Other Modules
-
-</summary>
-
-### Modules
-A Python module is a **collection of tools** for specific actions. Some of the libraries available in Python are:
-
-| Library | Description |
-| -- | -- |
-| [math](https://docs.python.org/3/library/math.html) | Provides mathematical operations |
-| ghpythonlib.components | Contains the tools of the Grasshopper components |
-| [Rhino.Geometry](https://developer.rhino3d.com/api/rhinocommon/namespace/rhino.geometry/) | part of "RhinoCommon" tools, provides geometry types related to Rhino's API |
-| [rhinoscryptsyntax](https://developer.rhino3d.com/api/RhinoScriptSyntax/) | provides a simpler set of Python functions that make common Rhino operations easier to perform |
-
-`RhinoCommon` is the programming interface (API) that allows you to access and control Rhino's functionality through code.
-
-***
-#### Loading
-
-Libraries can be **loaded** using `import`:
-````
-import math
-````
-or assign another name using `as`:
-````
-import Rhino.Geometry as rg
-````
-
-This makes them available in the code. 
-***
-
-#### Calling tools
-
-After they are loaded, they can be **called** by writing their name:
-````
-import math
-
-math.sqrt(2)
-````
-The interface provides hints after typing `.`:
-
-<image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/Python_Libraries_Hints.png width="600">
-
-***
-
-### RhinoCommon
-
-RhinoCommon works similarly to the Grasshopper components. It contains multiple **classes** (function categories) and under them **functions**.
-
-For example, this is how a point gets generated:
-<image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/Python_RhinoCommon_circle.png>
-
-In this case:
-1. `rg.Point3d()` creates a point, inside `x`, `y` and `z` get indicated.
-2. `rg.Circle()` creates a circle. The previously created point is used as input, along with the desired radius.
-3. The component in Grasshopper should contain the output's name for it to output the geometry.
-
-The classes and functions in RhinoCommon also provide hints for the `inputs` required after creating the `(`:
-<image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/python_RhinoCommon_hints.png width="600">
-
-***
-
-#### Structure
-
-
-
 </details>
 
 Some of the images and information in this section come from the [Rhino Developer Documentation](https://developer.rhino3d.com/guides/scripting/scripting-gh-python/) or from the sites listed at the beginning of the page.

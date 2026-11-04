@@ -143,10 +143,15 @@ import Rhino.Geometry
 
 #### Geometric types
 
-The **geometric types** include all elements present in Rhino, such as: Arc, Box, Brep, Circle, Point3d. Variables (additional information) or 
+The **geometric types** include all elements present in Rhino, such as: Arc, Box, Brep, Circle, Point3d. 
 
+Specific variables (additional information) or functions are related to each element type. These can be extracted or called on top of the element.
 
-For example, this is how a point gets generated:
+<image align="center" src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/Python_RhinoCommon_structure.png">
+
+***
+
+For example, this would be an option to generate a circle:
 <image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/Python_RhinoCommon_circle.png>
 
 In this case:

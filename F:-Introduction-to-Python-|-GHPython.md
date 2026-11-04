@@ -835,6 +835,8 @@ The interface provides hints after typing `.`:
 
 <image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/Python_Libraries_Hints.png width="600">
 
+***
+
 ### RhinoCommon
 
 RhinoCommon works similarly to the Grasshopper components. It contains multiple **classes** (function categories) and under them **functions**.
@@ -844,11 +846,17 @@ For example, this is how a point gets generated:
 
 In this case:
 1. `rg.Point3d()` creates a point, inside `x`, `y` and `z` get indicated.
-2. `rg.Circle()` creates a circle, inside `the point created is used as an input, together with the radius wanted.
+2. `rg.Circle()` creates a circle. The point created previously is used as an input, together with the radius wanted.
 3. The component in Grasshopper should contain the output's name for it to output the geometry.
 
 The classes and functions in RhinoCommon also provide hints for the `inputs` required after creating the `(`:
 <image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/python_RhinoCommon_hints.png width="600">
+
+***
+
+#### Structure
+
+
 
 </details>
 

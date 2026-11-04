@@ -87,7 +87,7 @@ Using variables is useful because they can be called at any point, specified wit
 <details>
 <summary>
 
-## RhinoCommon & Other Modules
+## <img src="https://developer.rhino3d.com/api/rhinocommon/assets/logo-dark.svg" width=30> RhinoCommon & Other Modules
 
 </summary>
 

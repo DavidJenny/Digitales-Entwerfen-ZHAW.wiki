@@ -49,6 +49,12 @@ The **Access** types available are:
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Inputs.png"> 
 
+### Output modification
+
+The names and hints of outputs can be specified in the same way. The variable must be declared as an output to be extracted from the component.
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/Python_Outputs_Preview.png">
+
 ***
 
 ### out
@@ -63,3 +69,97 @@ The `out` output functions as a **Standard Output/Error** parameter option. It d
 
 <details>
 <summary>
+
+## Value application
+</summary>
+
+The variables can be any word (not only letters).
+
+When used in Grasshopper, values can be used **directly** in the line (1), assigned to **variables** (2), or assigned to the **inputs** of the component (3). 
+
+<img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Math2.png">
+
+Using variables is useful because they can be called at any point, specified with a purpose outside the component, linked to geometry in the code, and used for other functions.
+
+***
+</details>
+
+<details>
+<summary>
+
+## RhinoCommon & Other Modules
+
+</summary>
+
+### Modules
+A Python module is a **collection of tools** for specific actions. Some of the libraries available in Python are:
+
+| Library | Description |
+| -- | -- |
+| [math](https://docs.python.org/3/library/math.html) | Provides mathematical operations |
+| ghpythonlib.components | Contains the tools of the Grasshopper components |
+| [Rhino.Geometry](https://developer.rhino3d.com/api/rhinocommon/namespace/rhino.geometry/) | part of "RhinoCommon" tools, provides geometry types related to Rhino's API |
+| [rhinoscryptsyntax](https://developer.rhino3d.com/api/RhinoScriptSyntax/) | provides a simpler set of Python functions that make common Rhino operations easier to perform |
+
+***
+#### Loading
+
+Libraries can be **loaded** using `import`:
+````
+import math
+````
+or assign another name using `as`:
+````
+import Rhino.Geometry as rg
+````
+
+This makes them available in the code. 
+***
+
+#### Calling tools
+
+After they are loaded, they can be **called** by writing their name:
+````
+import math
+
+math.sqrt(2)
+````
+The interface provides hints after typing `.`:
+
+<image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/Python_Libraries_Hints.png width="600">
+
+***
+
+### RhinoCommon
+
+`RhinoCommon` is the programming interface (API) that allows you to access and control Rhino's functionality through code.
+
+Its namespace (category of tools) `Geometry`, allows manipulating geometry.
+
+It can be imported as:
+````
+import Rhino.Geometry
+````
+
+#### Geometric types
+
+The **geometric types** include all elements present in Rhino, such as: Arc, Box, Brep, Circle, Point3d. Variables (additional information) or 
+
+
+For example, this is how a point gets generated:
+<image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/Python_RhinoCommon_circle.png>
+
+In this case:
+1. `rg.Point3d()` creates a point, inside `x`, `y` and `z` get indicated.
+2. `rg.Circle()` creates a circle. The previously created point is used as input, along with the desired radius.
+3. The component in Grasshopper should contain the output's name for it to output the geometry.
+
+The classes and functions in RhinoCommon also provide hints for the `inputs` required after creating the `(`:
+<image src=https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki%20assets/python_RhinoCommon_hints.png width="600">
+
+***
+
+#### Structure
+
+</details>
+

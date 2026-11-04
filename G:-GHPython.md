@@ -49,6 +49,8 @@ The **Access** types available are:
 
 <img src="https://github.com/DavidJenny/Digitales-Entwerfen-ZHAW/blob/main/wiki assets/Python_Inputs.png"> 
 
+***
+
 ### Output modification
 
 The names and hints of outputs can be specified in the same way. The variable must be declared as an output to be extracted from the component.

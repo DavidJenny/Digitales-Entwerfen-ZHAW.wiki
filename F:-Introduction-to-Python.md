@@ -720,6 +720,17 @@ for index, value in enumerate(["one", "two", "three"]):
 <details>
 <summary>
 
+## Conditionals
+
+</summary>
+
+...
+
+</details>
+
+<details>
+<summary>
+
 ## Functions
 
 </summary>
